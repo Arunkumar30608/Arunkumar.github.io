@@ -57,9 +57,9 @@ It provides a platform for recruiters, developers, and visitors to learn more ab
 
 ##  Connect With Me
 
-- **GitHub:** [Your GitHub Profile](https://github.com/your-username)
-- **LinkedIn:** [Your LinkedIn Profile](https://linkedin.com/in/your-profile)
-- **Email:** [your-email@gmail.com](mailto\:your-email@gmail.com)
+- **GitHub:** [Arunkumar30608](https://github.com/Arunkumar30608)
+- **LinkedIn:** [Arunkumar](https://www.linkedin.com/in/arunkumar-r-879051380?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- **Email:** [arunkumarcse368@gmail.com](mailto\:arunkumarcse368@gmail.com)
 
 ##  Support
 
