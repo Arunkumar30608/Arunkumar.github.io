@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ARUNKUMAR.R - Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Arunkumar R, a Full Stack Developer skilled in building responsive websites, relational databases, and modern web applications."
+    />
+    <meta property="og:title" content="ARUNKUMAR.R - Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Portfolio of Arunkumar R, a Full Stack Developer skilled in building responsive websites, relational databases, and modern web applications."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Outfit', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+              mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        font-family: 'Outfit', ui-sans-serif, system-ui, sans-serif;
+        background-color: #ffffff;
+        color: #000000;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-white text-black min-h-screen flex flex-col selection:bg-black selection:text-white">
+    <!-- Header -->
+    <header class="w-full bg-white/95 backdrop-blur-sm border-b border-gray-100 sticky top-0 z-40">
+      <div class="max-w-[1400px] mx-auto px-6 md:px-16 py-4 md:py-5 flex items-center justify-between gap-8">
+        <a
+          href="#home"
+          class="font-extrabold text-lg md:text-xl tracking-tight text-black hover:opacity-80 transition-opacity whitespace-nowrap shrink-0"
+        >
+          ARUNKUMAR.R
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-10 text-xs font-semibold tracking-wider text-black">
+          <a href="#home" class="text-gray-700 hover:text-black transition-colors whitespace-nowrap shrink-0">HOME</a>
+          <a href="#about" class="text-gray-700 hover:text-black transition-colors whitespace-nowrap shrink-0">ABOUT ME</a>
+          <a href="#skills" class="text-gray-700 hover:text-black transition-colors whitespace-nowrap shrink-0">SKILLS</a>
+          <a href="#contact" class="text-gray-700 hover:text-black transition-colors whitespace-nowrap shrink-0">CONTACT ME</a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <button
+            type="button"
+            id="open-profile-btn"
+            aria-label="Open Developer Profile Summary"
+            class="w-9 h-9 md:w-8 md:h-8 rounded-full bg-black text-white flex items-center justify-center hover:bg-neutral-800 transition-colors cursor-pointer"
+          >
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            class="md:hidden w-10 h-10 flex items-center justify-center border border-gray-200 text-black hover:bg-gray-50 transition-colors cursor-pointer"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" aria-label="Mobile Navigation" class="hidden md:hidden border-t border-gray-100 bg-white px-6 py-4 flex-col gap-3">
+        <a href="#home" class="mobile-nav-link py-2 text-xs font-bold tracking-wider uppercase border-b border-gray-100 text-black">HOME</a>
+        <a href="#about" class="mobile-nav-link py-2 text-xs font-bold tracking-wider uppercase border-b border-gray-100 text-gray-600">ABOUT ME</a>
+        <a href="#skills" class="mobile-nav-link py-2 text-xs font-bold tracking-wider uppercase border-b border-gray-100 text-gray-600">SKILLS</a>
+        <a href="#contact" class="mobile-nav-link py-2 text-xs font-bold tracking-wider uppercase text-gray-600">CONTACT ME</a>
+      </nav>
+    </header>
+
+    <main class="w-full flex-1">
+      <!-- Hero Section -->
+      <section id="home" class="max-w-[1400px] mx-auto px-6 md:px-16 pt-12 md:pt-16 pb-20 md:pb-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-7 pr-0 lg:pr-10">
+            <div class="w-2.5 h-2.5 bg-gray-400 mb-6" aria-hidden="true"></div>
+            <h1 class="text-5xl sm:text-6xl md:text-7xl font-black tracking-tight leading-none text-black mb-3">
+              ARUNKUMAR.R
+            </h1>
+            <h2 class="text-lg sm:text-xl md:text-2xl font-bold tracking-wider text-black mb-6 uppercase">
+              FULL STACK DEVELOPER
+            </h2>
+            <p class="text-gray-700 text-sm md:text-base leading-relaxed max-w-xl mb-10">
+              Passionate Full Stack Developer skilled in building responsive websites and user-friendly web applications.<br class="hidden sm:inline" />
+              Focused on creating innovative digital solutions and continuously improving my development skills.
+            </p>
+            <div class="flex flex-wrap items-center gap-4">
+              <a
+                href="#contact"
+                class="inline-flex items-center justify-center bg-black text-white text-xs font-bold px-7 py-3.5 tracking-wider hover:bg-neutral-800 transition-colors whitespace-nowrap shrink-0"
+              >
+                GET IN TOUCH &nbsp;↓
+              </a>
+              <a
+                href="#skills"
+                class="inline-flex items-center justify-center bg-white text-black border border-gray-200 text-xs font-bold px-7 py-3.5 tracking-wider hover:bg-gray-50 hover:border-gray-300 transition-colors whitespace-nowrap shrink-0"
+              >
+                VIEW SKILLS &nbsp;&lt; &gt;
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 flex justify-center lg:justify-end">
+            <div class="relative w-full max-w-[420px]">
+              <div aria-hidden="true" class="absolute inset-0 bg-[#E5E7EB] rounded-t-[80px] rounded-b-none translate-x-2 -translate-y-2"></div>
+              <div class="relative bg-[#FAFAFA] rounded-t-[75px] rounded-b-none overflow-hidden shadow-sm border border-gray-200">
+                <div id="portrait-container" class="w-full h-[440px] sm:h-[480px] overflow-hidden bg-neutral-100 flex items-center justify-center">
+                  <img
+                    id="portrait-img"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOcAzehtpNsVUJnD7gnwD2KN4GThWni7p9YKzmb7iqhJAEpvZuDPpmGGtDrtslYIlpkxGEWmeW-trEJPe7CKvMSdIn30htcmelqjC4T_qJ-pzglZ6DymjS6WLfMXMa4xCyhKy_hkJHUNScXw6lk1jTelhbMFsyZ5zUqbVRHHLqywqibcje2KAFrLb_lbaSjsM1SkYeK8As3OJ5MJYtfPyA3v1tN4-G9LHqfRSomebyLDfFrnPdw4yN"
+                    alt="Arunkumar R — Full Stack Developer"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-full object-cover object-top"
+                  />
+                  <div id="portrait-fallback" class="hidden w-full h-full flex-col items-center justify-center bg-gradient-to-b from-neutral-100 to-neutral-200 px-8 text-center">
+                    <div class="w-24 h-24 rounded-full border border-neutral-300 bg-white flex items-center justify-center mb-5">
+                      <span class="text-2xl font-black tracking-tight text-black">AR</span>
+                    </div>
+                    <span class="text-xs font-bold tracking-widest uppercase text-black mb-1">ARUNKUMAR.R</span>
+                    <span class="text-[11px] font-mono tracking-wider uppercase text-gray-600">FULL STACK DEVELOPER</span>
+                  </div>
+                </div>
+                <div class="bg-white py-3 px-6 flex items-center justify-between border-t border-gray-100">
+                  <span class="text-[11px] font-bold tracking-widest text-black uppercase">ARUNKUMAR.R</span>
+                  <span class="text-[10px] font-mono font-bold tracking-wider text-gray-700 uppercase">ACTIVE</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="bg-[#FBFBFB] border-t border-b border-gray-100 py-20 md:py-24">
+        <div class="max-w-[1400px] mx-auto px-6 md:px-16">
+          <h2 class="text-4xl md:text-5xl font-black tracking-tight text-black mb-10 md:mb-12">
+            ABOUT ME
+          </h2>
+
+          <div class="bg-white p-8 md:p-12 border border-gray-200/80 shadow-[0_2px_4px_rgba(0,0,0,0.02)] max-w-5xl">
+            <div class="space-y-6 text-base md:text-xl font-normal text-gray-800 leading-relaxed">
+              <p>
+                I am a passionate and dedicated Full Stack Developer with a strong interest in designing and developing modern, responsive, and user-friendly web applications. I have knowledge of HTML, CSS, JavaScript, and Git/GitHub, along with practical exposure to full stack development through online internship experience.
+              </p>
+              <p>
+                I enjoy transforming creative ideas into functional digital solutions and continuously improving my technical and problem-solving skills. I am always eager to explore new technologies, learn industry-relevant tools, and work on real-world projects that challenge my abilities. My goal is to become a skilled developer, build innovative applications, and contribute to meaningful projects while growing professionally in the technology industry.
+              </p>
+            </div>
+            <div class="mt-8 pt-6 border-t border-gray-100 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs text-gray-600">
+              <span>Full Stack Web Development</span>
+              <span aria-hidden="true" class="text-gray-300">·</span>
+              <span>Online Internship Experience</span>
+              <span aria-hidden="true" class="text-gray-300">·</span>
+              <span>Relational Databases &amp; Version Control</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="py-20 md:py-24 max-w-[1400px] mx-auto px-6 md:px-16">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12">
+          <h2 class="text-4xl md:text-5xl font-black tracking-tight text-black">
+            MY SKILLS
+          </h2>
+
+          <div role="tablist" aria-label="Filter skills by tier" class="inline-flex items-center p-1 bg-[#F4F4F5] border border-gray-200/80 self-start sm:self-auto">
+            <button type="button" data-filter="all" class="skill-filter-btn px-3.5 py-2 text-[10px] font-bold tracking-wider uppercase transition-colors bg-black text-white cursor-pointer">
+              ALL TIERS
+            </button>
+            <button type="button" data-filter="tier-01" class="skill-filter-btn px-3.5 py-2 text-[10px] font-bold tracking-wider uppercase transition-colors text-gray-600 hover:text-black cursor-pointer">
+              TIER 01 · ADVANCED
+            </button>
+            <button type="button" data-filter="tier-02" class="skill-filter-btn px-3.5 py-2 text-[10px] font-bold tracking-wider uppercase transition-colors text-gray-600 hover:text-black cursor-pointer">
+              TIER 02 · BEGINNER
+            </button>
+          </div>
+        </div>
+
+        <!-- Tier 01 -->
+        <div id="tier-01-block" class="mb-16">
+          <div class="flex items-center gap-3 mb-6">
+            <span class="bg-black text-white text-[10px] font-bold px-2.5 py-0.5 tracking-wider uppercase">TIER 01</span>
+            <h3 class="text-base md:text-lg font-bold tracking-tight text-black uppercase">ADVANCED LEVEL</h3>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-[#FBFBFB] p-8 border border-gray-200/80 flex flex-col justify-between min-h-[220px]">
+              <div>
+                <div class="flex items-center justify-between gap-3 mb-2">
+                  <span class="text-[10px] font-mono tracking-wider text-gray-500 uppercase">VERSION ARCHITECTURE</span>
+                  <span class="bg-black text-white text-[9px] font-bold px-2 py-0.5 tracking-wider uppercase">ADVANCED</span>
+                </div>
+                <h4 class="text-2xl font-black tracking-tight text-black mb-3">GIT &amp; GITHUB</h4>
+                <p class="text-xs text-gray-600 leading-relaxed mb-6">
+                  Trunk-based delivery, branch governance, PR lifecycles, automated CI/CD workflows, merge collision resolution, and production tags.
+                </p>
+              </div>
+              <div>
+                <div class="flex items-center justify-between text-[10px] font-bold tracking-wider mb-2">
+                  <span class="text-gray-700 uppercase">PRODUCTION PROFICIENCY</span>
+                  <span class="text-black font-mono tabular-nums">95%</span>
+                </div>
+                <div class="w-full bg-gray-200 h-1 overflow-hidden">
+                  <div class="bg-black h-full" style="width: 95%"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-[#FBFBFB] p-8 border border-gray-200/80 flex flex-col justify-between min-h-[220px]">
+              <div>
+                <div class="flex items-center justify-between gap-3 mb-2">
+                  <span class="text-[10px] font-mono tracking-wider text-gray-500 uppercase">RELATIONAL PERSISTENCE</span>
+                  <span class="bg-black text-white text-[9px] font-bold px-2 py-0.5 tracking-wider uppercase">ADVANCED</span>
+                </div>
+                <h4 class="text-2xl font-black tracking-tight text-black mb-3">MYSQL</h4>
+                <p class="text-xs text-gray-600 leading-relaxed mb-6">
+                  Relational schema modeling, indexing &amp; query tuning, transaction safety, foreign key constraints, and normalized relational structures.
+                </p>
+              </div>
+              <div>
+                <div class="flex items-center justify-between text-[10px] font-bold tracking-wider mb-2">
+                  <span class="text-gray-700 uppercase">QUERY OPTIMIZATION &amp; SCHEMA</span>
+                  <span class="text-black font-mono tabular-nums">90%</span>
+                </div>
+                <div class="w-full bg-gray-200 h-1 overflow-hidden">
+                  <div class="bg-black h-full" style="width: 90%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tier 02 -->
+        <div id="tier-02-block">
+          <div class="flex items-center gap-3 mb-6">
+            <span class="border border-gray-300 text-gray-700 text-[10px] font-bold px-2.5 py-0.5 tracking-wider bg-white uppercase">TIER 02</span>
+            <h3 class="text-base md:text-lg font-bold tracking-tight text-black uppercase">BEGINNER LEVEL</h3>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-[#FBFBFB] p-8 border border-gray-200/80 flex flex-col justify-between min-h-[220px]">
+              <div>
+                <div class="flex items-center justify-between gap-3 mb-2">
+                  <span class="text-[10px] font-mono tracking-wider text-gray-500 uppercase">MARKUP PROTOCOL</span>
+                  <span class="bg-gray-100 text-gray-600 text-[9px] font-bold px-2 py-0.5 tracking-wider uppercase">BEGINNER LEVEL</span>
+                </div>
+                <h4 class="text-2xl font-black tracking-tight text-black mb-3">HTML</h4>
+                <p class="text-xs text-gray-600 leading-relaxed mb-6">
+                  Semantic DOM structure, screen reader accessibility, meta tagging, and clean responsive modern layouts.
+                </p>
+              </div>
+              <div>
+                <div class="flex items-center justify-between text-[10px] font-bold tracking-wider mb-2">
+                  <span class="text-gray-700 uppercase">SEMANTIC PRECISION</span>
+                  <span class="text-gray-600 uppercase">BEGINNER LEVEL</span>
+                </div>
+                <div class="w-full bg-gray-200 h-1 overflow-hidden">
+                  <div class="bg-black h-full" style="width: 40%"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-[#FBFBFB] p-8 border border-gray-200/80 flex flex-col justify-between min-h-[220px]">
+              <div>
+                <div class="flex items-center justify-between gap-3 mb-2">
+                  <span class="text-[10px] font-mono tracking-wider text-gray-500 uppercase">PRESENTATION ENGINE</span>
+                  <span class="bg-gray-100 text-gray-600 text-[9px] font-bold px-2 py-0.5 tracking-wider uppercase">BEGINNER LEVEL</span>
+                </div>
+                <h4 class="text-2xl font-black tracking-tight text-black mb-3">CSS</h4>
+                <p class="text-xs text-gray-600 leading-relaxed mb-6">
+                  Flexbox layout orchestration, CSS Grid systems, responsive media queries, and modern UI styling methodologies.
+                </p>
+              </div>
+              <div>
+                <div class="flex items-center justify-between text-[10px] font-bold tracking-wider mb-2">
+                  <span class="text-gray-700 uppercase">LAYOUT MECHANICS</span>
+                  <span class="text-gray-600 uppercase">BEGINNER LEVEL</span>
+                </div>
+                <div class="w-full bg-gray-200 h-1 overflow-hidden">
+                  <div class="bg-black h-full" style="width: 45%"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-[#FBFBFB] p-8 border border-gray-200/80 flex flex-col justify-between min-h-[220px]">
+              <div>
+                <div class="flex items-center justify-between gap-3 mb-2">
+                  <span class="text-[10px] font-mono tracking-wider text-gray-500 uppercase">CONCURRENCY &amp; DOM</span>
+                  <span class="bg-gray-100 text-gray-600 text-[9px] font-bold px-2 py-0.5 tracking-wider uppercase">BEGINNER LEVEL</span>
+                </div>
+                <h4 class="text-2xl font-black tracking-tight text-black mb-3">JAVASCRIPT</h4>
+                <p class="text-xs text-gray-600 leading-relaxed mb-6">
+                  ES6+ syntax standards, asynchronous programming with Promises, DOM event manipulation, and Fetch API integrations.
+                </p>
+              </div>
+              <div>
+                <div class="flex items-center justify-between text-[10px] font-bold tracking-wider mb-2">
+                  <span class="text-gray-700 uppercase">SCRIPTING LOGIC</span>
+                  <span class="text-gray-600 uppercase">BEGINNER LEVEL</span>
+                </div>
+                <div class="w-full bg-gray-200 h-1 overflow-hidden">
+                  <div class="bg-black h-full" style="width: 40%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="bg-[#FAFAFA] border-t border-gray-100 py-20 md:py-24">
+        <div class="max-w-[1400px] mx-auto px-6 md:px-16">
+          <h2 class="text-4xl md:text-5xl font-black tracking-tight text-black mb-10 md:mb-12">
+            CONTACT ME
+          </h2>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+            <div class="lg:col-span-7 flex flex-col space-y-6">
+              <!-- Email Card -->
+              <div class="bg-white p-8 border border-gray-200/80">
+                <div class="flex items-center justify-between gap-4 mb-4">
+                  <span class="bg-black text-white text-[10px] font-bold px-2.5 py-0.5 tracking-wider uppercase">PRIMARY INBOX</span>
+                  <a href="mailto:arunkumarcse368@gmail.com" class="text-[10px] font-mono tracking-wider text-gray-500 uppercase hover:text-black">
+                    CLICK TO COMPOSE
+                  </a>
+                </div>
+                <a
+                  href="mailto:arunkumarcse368@gmail.com"
+                  class="block text-2xl md:text-3xl font-extrabold text-black tracking-tight mb-2 hover:opacity-80 transition-opacity break-all"
+                >
+                  arunkumarcse368@gmail.com
+                </a>
+                <p class="text-xs text-gray-500 leading-relaxed mb-6">
+                  Primary production dispatch address. Directly triggers your operating system default mail client ready for composition.
+                </p>
+                <div class="flex flex-wrap items-center gap-3">
+                  <a
+                    href="mailto:arunkumarcse368@gmail.com"
+                    class="inline-flex items-center gap-2 bg-black text-white text-[11px] font-bold px-5 py-3 tracking-wider hover:bg-neutral-800 transition-colors uppercase"
+                  >
+                    <span>SEND EMAIL NOW</span>
+                  </a>
+                  <button
+                    type="button"
+                    id="copy-email-btn"
+                    class="inline-flex items-center gap-2 bg-gray-100 text-gray-800 text-[11px] font-bold px-5 py-3 tracking-wider hover:bg-gray-200 transition-colors uppercase cursor-pointer"
+                  >
+                    COPY ADDRESS
+                  </button>
+                </div>
+              </div>
+
+              <!-- Phone Card -->
+              <div class="bg-white p-8 border border-gray-200/80 flex-1 flex flex-col justify-between">
+                <div>
+                  <span class="text-[10px] font-mono tracking-wider text-gray-500 uppercase block mb-2">
+                    DIRECT VOICE &amp; WHATSAPP
+                  </span>
+                  <a
+                    href="tel:+919342826355"
+                    class="text-xl md:text-2xl font-black text-black tracking-tight block mb-2 hover:opacity-80 tabular-nums"
+                  >
+                    +91 9342826355
+                  </a>
+                  <p class="text-xs text-gray-500 leading-relaxed mb-6">
+                    Standard carrier voice, SMS, or encrypted WhatsApp message transmission.
+                  </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-5">
+                  <a href="tel:+919342826355" class="text-xs font-bold tracking-wider text-black hover:opacity-75 uppercase">
+                    DIRECT CALL
+                  </a>
+                  <button
+                    type="button"
+                    id="copy-phone-btn"
+                    class="text-xs font-bold tracking-wider text-gray-600 hover:text-black uppercase cursor-pointer"
+                  >
+                    COPY NUMBER
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="lg:col-span-5">
+              <div class="bg-white p-8 md:p-10 border border-gray-200/80 flex flex-col justify-between h-full min-h-[540px]">
+                <div>
+                  <div class="flex items-center justify-between mb-1">
+                    <h3 class="text-sm font-bold tracking-wider text-black uppercase">contact me</h3>
+                    <svg class="w-4 h-4 text-gray-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                      <rect height="16" rx="2" width="20" x="2" y="4"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                  </div>
+                  <p class="text-xs text-gray-500 mb-8">for getting more information about me</p>
+
+                  <form id="contact-form" class="space-y-6" novalidate>
+                    <div>
+                      <label for="contact-name" class="block text-[10px] font-bold tracking-wider text-gray-600 uppercase mb-2">
+                        YOUR FULL NAME
+                      </label>
+                      <input
+                        id="contact-name"
+                        type="text"
+                        placeholder="e.g. Elena Rostova"
+                        class="w-full bg-[#FBFBFB] border border-gray-200/80 px-4 py-3.5 text-xs text-black placeholder-gray-400 focus:outline-none focus:border-black focus:bg-white"
+                      />
+                    </div>
+                    <div>
+                      <label for="contact-email" class="block text-[10px] font-bold tracking-wider text-gray-600 uppercase mb-2">
+                        RETURN EMAIL ADDRESS
+                      </label>
+                      <input
+                        id="contact-email"
+                        type="email"
+                        placeholder="e.g. client@organization.com"
+                        class="w-full bg-[#FBFBFB] border border-gray-200/80 px-4 py-3.5 text-xs text-black placeholder-gray-400 focus:outline-none focus:border-black focus:bg-white"
+                      />
+                    </div>
+                    <div>
+                      <label for="contact-message" class="block text-[10px] font-bold tracking-wider text-gray-600 uppercase mb-2">
+                        PROJECT SCOPE / MESSAGE
+                      </label>
+                      <textarea
+                        id="contact-message"
+                        rows="4"
+                        placeholder="Outline project specifications, technology stacks, timelines, or engagement models..."
+                        class="w-full bg-[#FBFBFB] border border-gray-200/80 px-4 py-3.5 text-xs text-black placeholder-gray-400 focus:outline-none focus:border-black focus:bg-white resize-none"
+                      ></textarea>
+                    </div>
+                    <p id="form-feedback" class="hidden text-xs font-medium px-3.5 py-2.5 border"></p>
+                    <button
+                      type="submit"
+                      class="w-full bg-black text-white text-xs font-bold py-4 tracking-widest uppercase hover:bg-neutral-800 transition-colors flex items-center justify-center gap-2 cursor-pointer"
+                    >
+                      <span>SEND</span>
+                      <span aria-hidden="true">▷</span>
+                    </button>
+                  </form>
+                </div>
+
+                <div class="pt-8 border-t border-gray-100 flex items-center justify-between text-[10px] font-mono tracking-wider text-gray-500 uppercase mt-8">
+                  <span>DIRECT MAIL DISPATCH</span>
+                  <span>ACTIVE</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full bg-[#FBFBFB] border-t border-gray-200 py-12">
+      <div class="max-w-[1400px] mx-auto px-6 md:px-16 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <div class="font-extrabold text-base tracking-tight text-black mb-1">ARUNKUMAR.R</div>
+          <p class="text-xs text-gray-500 font-normal">
+            © 2026 ARUNKUMAR.R. All rights reserved. Swiss editorial architecture.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-x-8 gap-y-2 text-xs font-bold tracking-wider text-black">
+          <a href="tel:+919342826355" class="hover:text-gray-600 transition-colors tabular-nums">
+            +91 9342826355
+          </a>
+          <a href="mailto:arunkumarcse368@gmail.com" class="hover:text-gray-600 transition-colors uppercase">
+            ARUNKUMARCSE368@GMAIL.COM
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Profile Modal -->
+    <div id="profile-modal" role="dialog" aria-modal="true" aria-labelledby="profile-modal-title" class="hidden fixed inset-0 z-50 items-center justify-center bg-black/50 p-4">
+      <div class="w-full max-w-md bg-white border border-gray-200 p-8 shadow-lg">
+        <div class="flex items-start justify-between gap-4 mb-6">
+          <div>
+            <span class="text-[10px] font-mono tracking-wider text-gray-500 uppercase block mb-1">DEVELOPER PROFILE</span>
+            <h3 id="profile-modal-title" class="text-2xl font-black tracking-tight text-black">ARUNKUMAR.R</h3>
+            <p class="text-xs font-bold tracking-wider text-gray-700 uppercase mt-1">FULL STACK DEVELOPER</p>
+          </div>
+          <button
+            type="button"
+            id="close-profile-btn"
+            aria-label="Close developer profile"
+            class="w-9 h-9 border border-gray-200 flex items-center justify-center text-gray-700 hover:bg-gray-100 hover:text-black cursor-pointer"
+          >
+            ✕
+          </button>
+        </div>
+        <p class="text-xs text-gray-700 leading-relaxed mb-6">
+          Passionate Full Stack Developer skilled in building responsive websites and user-friendly web applications, with practical exposure through online internship experience.
+        </p>
+        <div class="border-t border-b border-gray-100 py-4 mb-6">
+          <span class="text-[10px] font-bold tracking-wider text-gray-500 uppercase block mb-2">CORE STACK SUMMARY</span>
+          <p class="text-xs text-black font-medium">GIT &amp; GITHUB · MYSQL · HTML · CSS · JAVASCRIPT</p>
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="#contact" class="profile-nav-link flex-1 text-center bg-black text-white text-xs font-bold py-3 tracking-wider uppercase hover:bg-neutral-800">
+            CONTACT ME
+          </a>
+          <a href="#skills" class="profile-nav-link flex-1 text-center border border-gray-200 text-black text-xs font-bold py-3 tracking-wider uppercase hover:bg-gray-50">
+            VIEW SKILLS
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Portrait fallback
+      var portraitImg = document.getElementById('portrait-img');
+      var portraitFallback = document.getElementById('portrait-fallback');
+      if (portraitImg && portraitFallback) {
+        portraitImg.addEventListener('error', function () {
+          portraitImg.classList.add('hidden');
+          portraitFallback.classList.remove('hidden');
+          portraitFallback.classList.add('flex');
+        });
+      }
+
+      // Mobile menu toggle
+      var mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      var mobileMenu = document.getElementById('mobile-menu');
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', function () {
+          var isHidden = mobileMenu.classList.contains('hidden');
+          mobileMenu.classList.toggle('hidden', !isHidden);
+          mobileMenu.classList.toggle('flex', isHidden);
+          mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileMenu.classList.add('hidden');
+            mobileMenu.classList.remove('flex');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Profile Modal
+      var profileModal = document.getElementById('profile-modal');
+      var openProfileBtn = document.getElementById('open-profile-btn');
+      var closeProfileBtn = document.getElementById('close-profile-btn');
+      function closeProfile() {
+        if (profileModal) {
+          profileModal.classList.add('hidden');
+          profileModal.classList.remove('flex');
+        }
+      }
+      if (openProfileBtn && profileModal) {
+        openProfileBtn.addEventListener('click', function () {
+          profileModal.classList.remove('hidden');
+          profileModal.classList.add('flex');
+        });
+      }
+      if (closeProfileBtn) {
+        closeProfileBtn.addEventListener('click', closeProfile);
+      }
+      if (profileModal) {
+        profileModal.addEventListener('click', function (e) {
+          if (e.target === profileModal) closeProfile();
+        });
+        document.querySelectorAll('.profile-nav-link').forEach(function (link) {
+          link.addEventListener('click', closeProfile);
+        });
+      }
+      window.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeProfile();
+      });
+
+      // Skill Filter
+      var filterButtons = document.querySelectorAll('.skill-filter-btn');
+      var tier1Block = document.getElementById('tier-01-block');
+      var tier2Block = document.getElementById('tier-02-block');
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var mode = btn.getAttribute('data-filter');
+          filterButtons.forEach(function (other) {
+            var active = other === btn;
+            other.classList.toggle('bg-black', active);
+            other.classList.toggle('text-white', active);
+            other.classList.toggle('text-gray-600', !active);
+          });
+          if (tier1Block && tier2Block) {
+            var showT1 = mode === 'all' || mode === 'tier-01';
+            var showT2 = mode === 'all' || mode === 'tier-02';
+            tier1Block.classList.toggle('hidden', !showT1);
+            tier2Block.classList.toggle('hidden', !showT2);
+            tier1Block.classList.toggle('mb-16', showT1 && showT2);
+          }
+        });
+      });
+
+      // Clipboard Copy
+      function setupCopy(btnId, text, defaultLabel, copiedLabel) {
+        var btn = document.getElementById(btnId);
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+          navigator.clipboard.writeText(text).then(function () {
+            btn.textContent = copiedLabel;
+            setTimeout(function () {
+              btn.textContent = defaultLabel;
+            }, 2200);
+          });
+        });
+      }
+      setupCopy('copy-email-btn', 'arunkumarcse368@gmail.com', 'COPY ADDRESS', 'COPIED ADDRESS');
+      setupCopy('copy-phone-btn', '+91 9342826355', 'COPY NUMBER', 'NUMBER COPIED');
+
+      // Contact Form
+      var contactForm = document.getElementById('contact-form');
+      var feedback = document.getElementById('form-feedback');
+      if (contactForm && feedback) {
+        contactForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = document.getElementById('contact-name').value.trim();
+          var email = document.getElementById('contact-email').value.trim();
+          var message = document.getElementById('contact-message').value.trim();
+
+          feedback.classList.remove('hidden', 'text-red-700', 'bg-red-50', 'border-red-200', 'text-black', 'bg-[#FBFBFB]', 'border-gray-200');
+          if (!name) {
+            feedback.textContent = 'Please enter your full name.';
+            feedback.classList.add('text-red-700', 'bg-red-50', 'border-red-200');
+            return;
+          }
+          if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            feedback.textContent = 'Please enter a valid return email address.';
+            feedback.classList.add('text-red-700', 'bg-red-50', 'border-red-200');
+            return;
+          }
+          if (message.length < 10) {
+            feedback.textContent = 'Please include at least 10 characters in your message.';
+            feedback.classList.add('text-red-700', 'bg-red-50', 'border-red-200');
+            return;
+          }
+
+          var subject = encodeURIComponent('Portfolio Inquiry from ' + name);
+          var body = encodeURIComponent('Name: ' + name + '\nReturn Email: ' + email + '\n\nMessage:\n' + message);
+          feedback.innerHTML = 'Inquiry ready for <strong>' + name + '</strong>. <a class="underline font-bold" href="mailto:arunkumarcse368@gmail.com?subject=' + subject + '&body=' + body + '">Open in Mail Client</a>';
+          feedback.classList.add('text-black', 'bg-[#FBFBFB]', 'border-gray-200');
+          contactForm.reset();
+        });
+      }
+    </script>
+  </body>
+</html>
