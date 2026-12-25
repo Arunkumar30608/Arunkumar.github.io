@@ -28,17 +28,14 @@ It provides a platform for recruiters, developers, and visitors to learn more ab
 - HTML5
 - CSS3
 - JavaScript
-- [Add additional technologies if used]
+
 
 ##  Project Structure
 
 ```text
-Personal-Portfolio/
+
 │
 ├── index.html
-├── style.css
-├── script.js
-├── images/
 └── README.md
 ```
 
